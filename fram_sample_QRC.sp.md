@@ -1,0 +1,1 @@
+fram_sample_QRC.sp file is a file created in cadence virtuoso QRC plugin and is a parasitic extraction of fram_sample.gds
